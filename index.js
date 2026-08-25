@@ -315,3 +315,17 @@ bot.on('callback_query', async (callbackQuery) => {
 });
 
 console.log("✅ Matric Helper Bot is running smoothly via Polling Mode");
+// ==========================================
+// RENDER PORT BINDING FIX
+// ==========================================
+const express = require('express');
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.get('/', (req, res) => {
+    res.send('🤖 Matric Helper Bot is alive and running 24/7!');
+});
+
+app.listen(PORT, () => {
+    console.log(`🌍 Express web server listening on port ${PORT}`);
+});
