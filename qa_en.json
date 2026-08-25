@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "keywords": ["marks", "divided"],
+    "question": "How are the marks divided in matric? / மெட்ரிக்கில் மதிப்பெண்கள் எவ்வாறு பிரிக்கப்படுகின்றன?",
+    "answer": "🇬🇧 English: 60% comes from college assessments (PB) and 40% comes from the final exam (PSPM).\n\n🇮🇳 தமிழ்: 60% கல்லூரி மதிப்பீடுகள் (PB) மற்றும் 40% இறுதி தேர்வில் (PSPM) இருந்து வருகிறது"
+  },
+  {
+    "id": 2,
+    "keywords": ["college", "marks"],
+    "question": "What is inside the 60% college marks (PB)? / 60% கல்லூரி மதிப்பெண்களுக்குள் என்ன இருக்கிறது?",
+    "answer": "🇬🇧 English: It includes your lab reports, practical tests, UPS quizzes, and assignments.\n\n🇮🇳 தமிழ்: இதில் உங்கள் ஆய்வக அறிக்கைகள், நடைமுறை சோதனைகள், யுபிஎஸ் வினாடி வினாக்கள் மற்றும் பணிகள் ஆகியவை அடங்கும்."
+  },
+  {
+    "id": 3,
+    "keywords": ["tablet"],
+    "question": "Is it good to buy a tablet for studying? / படிப்பதற்கு ஒரு கையடக்க கணினி (tablet) வாங்குவது நல்லதா?",
+    "answer": "🇬🇧 English: Yes. A tablet helps you keep your notes, quizzes, and past exam papers in one digital place.\n\n🇮🇳 தமிழ்: ஆம். உங்கள் குறிப்புகள், வினாடி வினாக்கள் மற்றும் கடந்த காலத் தேர்வுத் தாள்களை ஒரே டிஜிட்டல் இடத்தில் வைத்திருக்க ஒரு கையடக்க கணினி (tablet) உங்களுக்கு உதவுகிறது."
+  },
+  {
+    "id": 4,
+    "keywords": ["youtube", "notes", "tablet"],
+    "question": "How can I use YouTube videos to make notes on a tablet? / கையடக்க கணினி (tablet) குறிப்புகளை உருவாக்க யூடியூப் காணொளிகளை நான் எவ்வாறு பயன்படுத்தலாம்?",
+    "answer": "🇬🇧 English: You can screenshot the YouTube tutorial and paste it into your notes app to study later.\n\n🇮🇳 தமிழ்: நீங்கள் யூடியூப் காணொளிகளை ஸ்கிரீன் ஷாட் செய்து பின்னர் கையடக்க கணினி (tablet) இல் பதிவேற்றம் செய்யலாம்."
+  },
+  {
+    "id": 5,
+    "keywords": ["telegram", "channel", "notes"],
+    "question": "Where can I find a Telegram channel for all matric notes? / அனைத்து மெட்ரிக் குறிப்புகளை டெலிகிராம் சேனலை நான் எங்கே காணலாம்?",
+    "answer": "🇬🇧 English: You can join https://t.me/NotesForPSPM\n\n🇮🇳 தமிழ்: நீங்கள் 'https://t.me/NotesForPSPM' இல் சேரலாம்."
+  },
+  {
+    "id": 6,
+    "keywords": ["topic"],
+    "question": "What should I do if a topic is too hard during lectures? / வகுப்பு பாடங்களில் போது ஒரு தலைப்பு மிகவும் கடினமாக இருந்தால் நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Pay attention in class, watch YouTube tutorials, and ask your lecturers face-to-face or on Telegram.\n\n🇮🇳 தமிழ்: வகுப்பில் கவனம் செலுத்துங்கள், யூடியூப் காணொளிகளைப் பாருங்கள், உங்கள் ஆசிரியரை நேருக்கு நேர் அல்லது டெலிகிராமில் கேளுங்கள்."
+  },
+  {
+    "id": 7,
+    "keywords": ["chapters", "study"],
+    "question": "What should I do after studying all chapters? / அனைத்து அத்தியாயங்களையும் (Chapters) படித்த பிறகு நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Start practicing trial papers and past year questions as soon as possible.\n\n🇮🇳 தமிழ்: சோதனைத் தாள்கள் மற்றும் கடந்த ஆண்டு கேள்விகளை விரைவில் பயிற்சி செய்யத் தொடங்குங்கள்."
+  },
+  {
+    "id": 8,
+    "keywords": ["lab", "report"],
+    "question": "How do I make sure my lab report is correct? / எனது ஆய்வக அறிக்கை சரியானது என்பதை நான் எவ்வாறு உறுதி செய்வது?",
+    "answer": "🇬🇧 English: Show your report to your lecturer after the experiment and fix it until you understand it completely.\n\n🇮🇳 தமிழ்: பரிசோதனைக்கு பிறகு உங்கள் அறிக்கையை உங்கள் ஆசிரியரிடம் காட்டுங்கள், அதை நீங்கள் முழுமையாகப் புரிந்துகொள்ளும் வரை அதை சரிசெய்யவும்."
+  },
+  {
+    "id": 9,
+    "keywords": ["engineering", "Lab tests"],
+    "question": "Do all engineering students take the same lab tests? / அனைத்து பொறியியல் மாணவர்களும் ஒரே மாதிரியான ஆய்வகத் தேர்வுகளை எழுதுகிறார்களா?",
+    "answer": "🇬🇧 English: Yes, all engineering classes usually take the same lab tests.\n\n🇮🇳 தமிழ்: ஆம், அனைத்து பொறியியல் வகுப்புகளும் வழக்கமாக ஒரே ஆய்வக சோதனைகளை மேற்கொள்கின்றன."
+  },
+  {
+    "id": 10,
+    "keywords": ["lab test"],
+    "question": "What must I wear during a lab test? / ஆய்வக சோதனையின் போது நான் என்ன அணிய வேண்டும்?",
+    "answer": "🇬🇧 English: You must wear a lab coat. Gloves should be worn if required.\n\n🇮🇳 தமிழ்: நீங்கள் ஆய்வக மேலாடை அணிய வேண்டும் மற்றும் கையுறைகளை தேவைப்பட்டால் அணிய வேண்டும்."
+  },
+  {
+    "id": 11,
+    "keywords": ["lab test"],
+    "question": "What is the first thing to do when a lab test starts? / ஆய்வக சோதனை தொடங்கும் போது முதலில் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Check your tools, check the apparatus, and quickly write down important definitions and formulas.\n\n🇮🇳 தமிழ்: உங்கள் கருவிகளைச் சரிபார்த்து, முக்கியமான வரையறைகளையும் பொருள்களையும் விரைவாக எழுதுங்கள்."
+  },
+  {
+    "id": 12,
+    "keywords": ["lab results"],
+    "question": "Must I show my lab results to the lecturer before finishing? / எனது ஆய்வக முடிவுகளை நான் முடிப்பதற்கு முன்பு ஆசிரியரிடம் காட்ட வேண்டுமா?",
+    "answer": "🇬🇧 English: Yes, always verify your results with your lecturer before you finish the report.\n\n🇮🇳 தமிழ்: ஆம், நீங்கள் அறிக்கையை முடிப்பதற்கு முன்பு எப்போதும் உங்கள் முடிவுகளை உங்கள் ஆசிரியரிடம் சரிபார்க்கவும்."
+  },
+  {
+    "id": 13,
+    "keywords": ["experiment"],
+    "question": "What should I do after finishing my lab experiment? / எனது ஆய்வக பரிசோதனையை முடித்த பிறகு நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Clean your workspace properly.\n\n🇮🇳 தமிழ்: உங்கள் பணியிடத்தை சரியாக சுத்தம் செய்யுங்கள்."
+  },
+  {
+    "id": 14,
+    "keywords": ["semester", "lab tests"],
+    "question": "Are lab tests the same in Semester 1 and Semester 2? / முதல் பருவம் மற்றும் முதல் பருவம் -இல் ஆய்வக சோதனைகள் ஒரே மாதிரியானவையா?",
+    "answer": "🇬🇧 English: No, the format of the practical tests can change between Semester 1 and Semester 2.\n\n🇮🇳 தமிழ்: இல்லை, ஆய்வக சோதனைகளின் வடிவம் இடையில் மாறலாம்."
+  },
+  {
+    "id": 15,
+    "keywords": ["lab report"],
+    "question": "How should I write sentences in a lab report? / ஆய்வக அறிக்கையில் நான் எப்படி வாக்கியங்களை எழுத வேண்டும்?",
+    "answer": "🇬🇧 English: Use third-person passive voice.\n\n🇮🇳 தமிழ்: மூன்றாம் நபர் செயலற்ற குரலைப் பயன்படுத்தவும்."
+  },
+  {
+    "id": 16,
+    "keywords": ["tense", "lab report"],
+    "question": "What grammar tense should I use in lab reports? / ஆய்வக அறிக்கைகளில் நான் எந்த இலக்கணக் காலத்தைப் பயன்படுத்த வேண்டும்?",
+    "answer": "🇬🇧 English: You must use the past tense.\n\n🇮🇳 தமிழ்: நீங்கள் கடந்த காலத்தைப் பயன்படுத்த வேண்டும்."
+  },
+  {
+    "id": 17,
+    "keywords": ["lab report"],
+    "question": "What are the main sections inside a lab report? / ஆய்வக அறிக்கையில் உள்ள முக்கிய பிரிவுகள் யாவை?",
+    "answer": "🇬🇧 English: Objectives, Theory, Methodology, Results, Discussion, Conclusion.\n\n🇮🇳 தமிழ்: குறிக்கோள்கள், கோட்பாடு, முறை, முடிவுகள், விவாதம், முடிவு."
+  },
+  {
+    "id": 18,
+    "keywords": ["lab report", "format"],
+    "question": "Where can I check the correct format for my lab report? / எனது ஆய்வக அறிக்கையின் சரியான வடிவமைப்பை நான் எங்கே சரிபார்க்க முடியும்?",
+    "answer": "🇬🇧 English: Look at your lab manual and ask your lecturer to confirm.\n\n🇮🇳 தமிழ்: உங்கள் ஆய்வக கையேட்டைப் பார்த்து, உங்கள் ஆசிரியரை உறுதிப்படுத்தச் சொல்லுங்கள்."
+  },
+  {
+    "id": 19,
+    "keywords": ["AI", "UPS"],
+    "question": "What AI tools can help me study for my UPS? / எனது யுபிஎஸ்- க்கு என்ன செயற்கை நுண்ணறிவு கருவிகள் எனக்கு உதவ முடியும்?",
+    "answer": "🇬🇧 English: ChatGPT, Gemini, DeepSeek, Dola AI.\n\n🇮🇳 தமிழ்: ச்செட்ஜிபிட்டி, ஜெமினி, டீப்ஸீக், தோலா ஏஐ."
+  },
+  {
+    "id": 20,
+    "keywords": ["score", "target"],
+    "question": "What score should I target for my UPS? / எனது யு. பி. எஸ். க்கு நான் எந்த மதிப்பெண்ணை இலக்காகக் கொள்ள வேண்டும்?",
+    "answer": "🇬🇧 English: You should aim to get full marks.\n\n🇮🇳 தமிழ்: நீங்கள் முழு மதிப்பெண்களைப் பெறுவதை நோக்கமாகக் கொள்ள வேண்டும்."
+  },
+  {
+    "id": 21,
+    "keywords": ["UPS"],
+    "question": "Can I talk to friends if the UPS is done during class time? / வகுப்பு நேரத்தில் யுபிஎஸ் நடந்தால் நான் நண்பர்களுடன் பேச முடியுமா?",
+    "answer": "🇬🇧 English: No. If it is done during lecture time with a lecturer watching, you must do it alone.\n\n🇮🇳 தமிழ்: இல்லை. இது ஒரு ஆசிரியர் கண்காணிப்புடன் பாட நேரத்தில் செய்யப்பட்டால், நீங்கள் அதை தனியாக செய்ய வேண்டும்."
+  },
+  {
+    "id": 22,
+    "keywords": ["UPS"],
+    "question": "When is it okay to discuss UPS questions with friends? / நண்பர்களுடன் யுபிஎஸ் கேள்விகளைப் பற்றி விவாதிக்க எப்போது பரவாயில்லை?",
+    "answer": "🇬🇧 English: If the UPS is done outside of your normal class schedule, you can usually discuss it with friends.\n\n🇮🇳 தமிழ்: உங்கள் வழக்கமான வகுப்பு அட்டவணைக்கு வெளியே யுபிஎஸ் செய்யப்பட்டால், நீங்கள் வழக்கமாக அதை நண்பர்களுடன் விவாதிக்கலாம்."
+  },
+  {
+    "id": 23,
+    "keywords": ["UPS"],
+    "question": "What should I do before submitting my UPS? / எனது யுபிஎஸ் சமர்ப்பிப்பதற்கு முன் நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Always recheck all your answers before you click submit.\n\n🇮🇳 தமிழ்: சமர்ப்பி என்பதைக் கிளிக் செய்வதற்கு முன்பு உங்கள் எல்லா பதில்களையும் மீண்டும் சரிபார்க்கவும்."
+  },
+  {
+    "id": 24,
+    "keywords": ["UPS"],
+    "question": "Which subject has the longest UPS test? / எந்த பாடத்தில் மிக நீண்ட யுபிஎஸ் சோதனை உள்ளது?",
+    "answer": "🇬🇧 English: The Mathematics UPS usually takes more time to finish.\n\n🇮🇳 தமிழ்: கணித யுபிஎஸ் பொதுவாக முடிக்க அதிக நேரம் எடுக்கும்."
+  },
+  {
+    "id": 25,
+    "keywords": ["chemistry", "physics", "UPS"],
+    "question": "Are Chemistry and Physics UPS tests very hard? / வேதியியல்(Chemistry) மற்றும் இயற்பியல் (Physics) யுபிஎஸ் தேர்வுகள் மிகவும் கடினமானவையா?",
+    "answer": "🇬🇧 English: No, they are usually medium or moderate in difficulty.\n\n🇮🇳 தமிழ்: இல்லை, அவை பொதுவாக சிரமத்தில் நடுத்தர அல்லது மிதமானவை."
+  },
+  {
+    "id": 26,
+    "keywords": ["individual" , "assignment"],
+    "question": "How should I complete an individual assignment? / ஒரு தனிப்பட்ட பணியை நான் எவ்வாறு முடிக்க வேண்டும்?",
+    "answer": "🇬🇧 English: Try to do it first, show it to your lecturer to check, fix your mistakes, and rewrite it neatly.\n\n🇮🇳 தமிழ்: முதலில் அதைச் செய்ய முயற்சிக்கவும், அதை உங்கள் ஆசிரியரிடம் சரிபார்க்கவும், உங்கள் தவறுகளை சரிசெய்யவும், அதை நேர்த்தியாக மீண்டும் எழுதவும் காட்டுங்கள்."
+  },
+  {
+    "id": 27,
+    "keywords": ["group", "members", "assignment"],
+    "question": "How do I choose group members for assignments? / பணிக்கு குழு உறுப்பினர்களை நான் எவ்வாறு தேர்வு செய்வது?",
+    "answer": "🇬🇧 English: Pick friends who are active and responsible.\n\n🇮🇳 தமிழ்: சுறுசுறுப்பாகவும் பொறுப்பாகவும் இருக்கும் நண்பர்களைத் தேர்ந்தெடுங்கள்."
+  },
+  {
+    "id": 28,
+    "keywords": ["group", "assignment"],
+    "question": "How should we divide the work in a group assignment? / ஒரு குழு ஒதுக்கீட்டில் வேலையை நாம் எவ்வாறு பிரிக்க வேண்டும்?",
+    "answer": "🇬🇧 English: Divide all tasks equally among group members.\n\n🇮🇳 தமிழ்: அனைத்து பணிகளையும் குழு உறுப்பினர்களிடையே சமமாகப் பிரிக்கவும்."
+  },
+  {
+    "id": 29,
+    "keywords": ["group", "assignment"],
+    "question": "Can group members use different handwriting styles on the same assignment? / குழு உறுப்பினர்கள் ஒரே பணியில் வெவ்வேறு கையெழுத்து பாணிகளைப் பயன்படுத்த முடியுமா?",
+    "answer": "🇬🇧 English: Yes, members can write different sections separately using their own handwriting styles.\n\n🇮🇳 தமிழ்: ஆம், உறுப்பினர்கள் தங்கள் சொந்த கையெழுத்து பாணிகளைப் பயன்படுத்தி வெவ்வேறு பிரிவுகளை தனித்தனியாக எழுதலாம்."
+  },
+  {
+    "id": 30,
+    "keywords": ["group", "assignment"],
+     "question": "What must the group do before passing in the final assignment? / இறுதியில் பணி சமர்ப்பிப்பு செய்வதற்கு முன்பு குழு என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Put all the papers together and show it to your lecturer to check first.\n\n🇮🇳 தமிழ்: அனைத்து ஆவணங்களையும் ஒன்றாக இணைத்து, முதலில் சரிபார்க்க அதை உங்கள் ஆசிரியரிடம் காட்டுங்கள்."
+  },
+  {
+    "id": 31,
+    "keywords": ["trial papers", "semester 1","sem 1"],
+    "question": "Where can I get Semester 1 trial papers? / முதல் பருவம் சோதனைத் தாள்களை நான் எங்கே பெறலாம்?",
+    "answer": "🇬🇧 English: Join the PAL Telegram group (https://t.me/+TqYxsaqREKU3YWQ1) or use the Google Drive links in the guide.\n\n🇮🇳 தமிழ்: PAL டெலிகிராம் குழுவில் சேரவும் அல்லது வழிகாட்டியில் உள்ள Google இயக்கக இணைப்புகளைப் பயன்படுத்தவும்."
+  },
+  {
+    "id": 32,
+    "keywords": ["engineering","engineering", "tests"],
+    "question": "What tests will I take in the Engineering 1 subject? / பொறியியல் 1 பாடத்தில் நான் என்ன தேர்வுகளை எழுதுவேன்?",
+    "answer": "🇬🇧 English: You will take Engineering Drawing tests and AutoCAD tests.\n\n🇮🇳 தமிழ்: நீங்கள் பொறியியல் வரைதல் சோதனைகள் மற்றும் ஆட்டோகேட் சோதனைகளை எடுப்பீர்கள்."
+  },
+  {
+    "id": 33,
+    "keywords": ["drawing", "equipment", "engineering"],
+    "question": "What drawing equipment do I need to buy for Engineering 1? / பொறியியல் 1 க்கு நான் என்ன வரைதல் உபகரணங்களை வாங்க வேண்டும்?",
+    "answer": "🇬🇧 English: Buy an A3 or A2 technical drawing board and a professional T-square.\n\n🇮🇳 தமிழ்: ஒரு A3 அல்லது A2 தொழில்நுட்ப வரைதல் பலகை மற்றும் ஒரு தொழில்முறை டி-ஸ்கொயர் வாங்கவும்."
+  },
+  {
+    "id": 34,
+    "keywords": ["laptop", "engineering", "AutoCAD"],
+    "question": "Why must I bring a laptop to Engineering 1? / பொறியியல் 1 க்கு நான் ஏன் மடிக்கணினியை கொண்டு வர வேண்டும்?",
+    "answer": "🇬🇧 English: You need a laptop to learn how to use AutoCAD software.\n\n🇮🇳 தமிழ்: ஆட்டோகேட் மென்பொருளை எவ்வாறு பயன்படுத்துவது என்பதை அறிய உங்களுக்கு ஒரு மடிக்கணினி தேவை."
+  },
+  {
+    "id": 35,
+    "keywords": ["engineering", "theory", "calculations"],
+    "question": "Is Engineering 1 mostly calculations or theory? / பொறியியல் 1 பெரும்பாலும் கணக்கீடுகள் அல்லது கோட்பாடா?",
+    "answer": "🇬🇧 English: It is 90% theory and 10% calculations.\n\n🇮🇳 தமிழ்: இது 90% கோட்பாடு மற்றும் 10% கணக்கீடுகள் மட்டுமே."
+  },
+  {
+    "id": 36,
+    "keywords": ["engineering", "courses","semester 1", "sem 1"],
+    "question": "Do different engineering courses study different things in Semester 1? / பொறியியல் 1 இல் வெவ்வேறு பொறியியல் படிப்புகள் வெவ்வேறு விஷயங்களைப் படிக்கின்றனவா?",
+    "answer": "🇬🇧 English: No, all engineering students follow the same syllabus.\n\n🇮🇳 தமிழ்: இல்லை, அனைத்து பொறியியல் மாணவர்களும் ஒரே பாடத்திட்டத்தைப் பின்பற்றுகிறார்கள்."
+  },
+  {
+    "id": 37,
+    "keywords": ["chapters", "PSPM", "engineering"],
+    "question": "Which chapters will come out in the Engineering 1 PSPM exam? / பொறியியல் 1 பி. எஸ். பி. எம் தேர்வில் எந்த அத்தியாயங்கள் வெளிவரும்?",
+    "answer": "🇬🇧 English: All chapters can come out in the final exam.\n\n🇮🇳 தமிழ்: இறுதி தேர்வில் அனைத்து அத்தியாயங்களும் வெளிவரலாம்."
+  },
+  {
+    "id": 38,
+    "keywords": ["chemistry"],
+    "question": "Is Chemistry 1 hard? How do I study for it? / வேதியியல் 1 கடினமா? அதற்காக நான் எப்படிப் படிப்பது?",
+    "answer": "🇬🇧 English: It is mostly calculations. Practice daily, memorize formulas, and use ChemSnap notes.\n\n🇮🇳 தமிழ்: இது பெரும்பாலும் கணக்கீடுகளாகும். ஒவ்வொரு நாளும் பயிற்சி செய்யுங்கள், சூத்திரங்களை மனப்பாடம் செய்யுங்கள் மற்றும் ChemSnap குறிப்புகளைப் பயன்படுத்தவும்."
+  },
+  {
+    "id": 39,
+    "keywords": ["chemistry"],
+    "question": "How do I prepare for Semester 2 Chemistry during Semester 1? / முதல் பருவத்தின் பொது இரண்டாம் பருவத்தின் வேதியியலுக்கு நான் எவ்வாறு தயாராவது?",
+    "answer": "🇬🇧 English: Just revise the chapter you used for your assignment.\n\n🇮🇳 தமிழ்: உங்கள் பணிக்காக நீங்கள் பயன்படுத்திய அத்தியாயத்தை மீள்பார்வை செய்யுங்கள்."
+  },
+  {
+    "id": 40,
+    "keywords": ["physics", "formulae"],
+    "question": "Are formulas given in the Physics 1 exam? What should I focus on? / இயற்பியல் 1 தேர்வு சூத்திரங்கள் வழங்கப்பட்டுள்ளதா? நான் எதில் கவனம் செலுத்த வேண்டும்?",
+    "answer": "🇬🇧 English: Yes, some formulas are given. Focus on calculation problems and memorize the formulas not provided.\n\n🇮🇳 தமிழ்: ஆம், சில சூத்திரங்கள் கொடுக்கப்பட்டுள்ளன. கணக்கீட்டு சிக்கல்களில் கவனம் செலுத்துங்கள் மற்றும் வழங்கப்படாத சூத்திரங்களை மனப்பாடம் செய்யுங்கள்."
+  },
+  {
+    "id": 41,
+    "keywords": ["mathematics"],
+    "question": "What is the best way to pass Mathematics 1? / கணிதம் 1 இல் தேர்ச்சி பெற சிறந்த வழி எது?",
+    "answer": "🇬🇧 English: Practice questions regularly, follow lecturer notes, and revise basics from your assignment chapters.\n\n🇮🇳 தமிழ்: கேள்விகளை தவறாமல் பயிற்சி செய்யுங்கள், ஆசிரியர் குறிப்புகளைப் பின்பற்றுங்கள் மற்றும் உங்கள் பணிக்காக ஒதுக்கப்பட்ட அத்தியாயங்களின் அடிப்படைகளைத் தெரிந்து கொள்ளுங்கள்."
+  },
+  {
+    "id": 42,
+    "keywords": ["MUET", "band", "English test"],
+    "question": "What is MUET, and what band should I get? / MUET என்றால் என்ன, நான் எந்த மதிப்பெண்களை பெற வேண்டும்?",
+    "answer": "🇬🇧 English: It is an advanced English test like SPM. Practice speaking in groups and try to get Band 4 or higher.\n\n🇮🇳 தமிழ்: இது எஸ்.பி.எம் போன்ற மேம்பட்ட ஆங்கிலத் தேர்வாகும். குழுக்களாக பேசுவதைப் பயிற்சி செய்யுங்கள் மற்றும் பேண்ட் 4 அல்லது அதற்கு மேல் பெற முயற்சிக்கவும்."
+  },
+  {
+    "id": 43,
+    "keywords": ["MUET", "reference books"],
+    "question": "Should I buy MUET reference books? / நான் MUET குறிப்பு புத்தகங்களை வாங்க வேண்டுமா?",
+    "answer": "🇬🇧 English: No, standard guidebook purchases are generally not recommended.\n\n🇮🇳 தமிழ்: இல்லை, நிலையான வழிகாட்டி புத்தக கொள்முதல் பொதுவாக பரிந்துரைக்கப்படுவதில்லை."
+  },
+  {
+    "id": 44,
+    "keywords": ["Mechanical Engineering", "contact"],
+    "question": "Who can I contact if I need help with Mechanical Engineering 2? / இயந்திரப் பொறியியல் உதவி தேவைப்பட்டால் நான் யாரை தொடர்பு கொள்ளலாம்?",
+    "answer": "🇬🇧 English: You can message Sathya at +60168077560.\n\n🇮🇳 தமிழ்: நீங்கள் சத்யாவுக்கு +60168077560 என்ற எண்ணில் மெசேஜ் செய்யலாம்."
+  },
+  {
+    "id": 45,
+    "keywords": ["Mechanical Engineering"],
+    "question": "What should I do if I do not understand my Mechanical Engineering lecturer? / இயந்திரப் பொறியியல் ஒரு தலைப்பு எனக்கு புரியவில்லை என்றால் நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: You can consult your lecturer. If you still need help, meet Ts Syaf and say Sathya advised you to ask for help.\n\n🇮🇳 தமிழ்: உங்கள் ஆசிரியரை கலந்தாலோசியுங்கள். உங்களுக்கு இன்னும் உதவி தேவைப்பட்டால், நீங்கள் Ts Syaf ஐ சந்தித்து, ‘யாருக்காவது புரியவில்லை என்றால், உங்களை பார்க்க வேண்டும் என்று சகோதரர் சத்யா கூறினார்’ என்று கூறுங்கள்."
+  },
+  {
+    "id": 46,
+    "keywords": ["Mechanical Engineering"],
+    "question": "How many Mechanical Engineering lecturers are there? / இயந்திரப் பொறியியல் படிப்புக்கு எத்தனை ஆசிரியர்கள் உள்ளனர்?",
+    "answer": "🇬🇧 English: Two.\n\n🇮🇳 தமிழ்: இரண்டு."
+  },
+  {
+    "id": 47,
+    "keywords": ["lecturers", "approach", "relationship"],
+    "question": "How should I approach my lecturers? / ஒரு நல்ல உறவை ஏற்படுத்திக்கொள்ள எனது ஆசிரியர்களை நான் எவ்வாறு அணுக வேண்டும்?",
+    "answer": "🇬🇧 English: Greet them politely and casually when they are free, and ask questions about calculations.\n\n🇮🇳 தமிழ்: அவர்கள் கணக்கீட்டு அடிப்படையிலான கேள்விகளைக் கேட்க சுதந்திரமாக இருக்கும்போது அவர்களை பணிவுடனும் சாதாரணமாகவும் வாழ்த்தவும்."
+  },
+  {
+    "id": 48,
+    "keywords": ["lecturers", "relationship"],
+    "question": "Why is a good relationship with lecturers important? / உங்கள் ஆசிரியருடன் ஒரு நல்ல உறவு ஏன் முக்கியமானது?",
+    "answer": "🇬🇧 English: It can help you improve coursework and carry marks.\n\n🇮🇳 தமிழ்: இது உங்கள் பாடநெறி மற்றும் மதிப்பெண்களைக் கொண்டு செல்ல உங்களுக்கு உதவக்கூடும்."
+  },
+  {
+    "id": 49,
+    "keywords": ["mechanical" , "lecturers"],
+    "question": "How are the female Mechanical Engineering lecturers? / பெண் இயந்திர பொறியியல் ஆசிரியர்களின் சிறப்பியல்புகள் என்ன?",
+    "answer": "🇬🇧 English: They are strict but understanding, and they explain until students fully understand.\n\n🇮🇳 தமிழ்: அவர்கள் பொதுவாக கண்டிப்பானவர்கள், ஆனால் மிகவும் புரிந்துகொள்ளக்கூடியவர்கள், மாணவர்கள் முழுமையாகப் புரிந்துகொள்ளும் வரை அவர்கள் விளக்கங்களை மீண்டும் கூறுவார்கள்."
+  },
+  {
+    "id": 50,
+    "keywords": ["Mechanical Engineering", "mechanical", "calculations"],
+    "question": "How should I approach calculations in Mechanical Engineering 2? / இயந்திரப் பொறியியல் 2 பாடத்தில் உள்ள கணக்கீடுகள் கேள்விகளை எவ்வாறு அணுக வேண்டும்?",
+    "answer": "🇬🇧 English: Solve at least one calculation question daily as they form a big part of exams.\n\n🇮🇳 தமிழ்: கணக்கீடுகள் தேர்வுகளின் பெரும்பகுதியாக இருப்பதால், தினமும் குறைந்தது ஒரு கணக்கீட்டு கேள்வியையாவது தீர்க்கவும்."
+  },
+  {
+    "id": 51,
+    "keywords": ["Mechanical Engineering 2", "theory", "memorize"],
+    "question": "Should I fully memorize Mechanical Engineering 2 theory? / இயந்திரப் பொறியியல் 2 கருத்துகளை நான் முழுமையாக மனப்பாடம் செய்ய வேண்டுமா?",
+    "answer": "🇬🇧 English: No. Understand concepts instead of memorizing blindly.\n\n🇮🇳 தமிழ்: இல்லை. குருட்டுத்தனமாக மனப்பாடம் செய்வதற்குப் பதிலாக கருத்துக்களைப் புரிந்து கொள்ள முயற்சி செய்யுங்கள்."
+  },
+  {
+    "id": 52,
+    "keywords": ["exam", "predict", "questions"],
+    "question": "How can I predict exam questions? / தேர்வில் எந்தக் கேள்விகள் வரும் என்று நான் எவ்வாறு கணிக்க முடியும்?",
+    "answer": "🇬🇧 English: Check past-year papers to identify repeating question patterns.\n\n🇮🇳 தமிழ்: எந்தக் கேள்வி வடிவங்கள் மீண்டும் மீண்டும் வருகின்றன என்பதைப் பார்க்க கடந்த ஆண்டு தேர்வுத் தாள்களைப் பாருங்கள்."
+  },
+  {
+    "id": 53,
+    "keywords": ["UPS", "notes", "open book"],
+    "question": "Can I use notes during UPS exams? / யுபிஎஸ் தேர்வின் போது நான் எனது குறிப்புகளைப் பார்க்கலாமா?",
+    "answer": "🇬🇧 English: Yes, if no lecturer is monitoring, you can refer to notes.\n\n🇮🇳 தமிழ்: ஆம், அங்கே ஆசிரியர் யாரும் கண்காணிக்கவில்லை என்றால், நீங்கள் உங்கள் குறிப்புகள் அல்லது பொருட்களைப் பயன்படுத்தலாம்."
+  },
+  {
+    "id": 54,
+    "keywords": ["online UPS", "AI"],
+    "question": "What is a smart way to complete online UPS? / கண்காணிப்பாளர்கள் இல்லாத ஆன்லைன் யுபிஎஸ் தேர்வை முடிக்க ஒரு சிறந்த வழி என்ன?",
+    "answer": "🇬🇧 English: Discuss with friends and verify answers using AI, but be aware AI can be wrong.\n\n🇮🇳 தமிழ்: கேள்விகளை நண்பர்களுடன் கலந்துரையாடி, உங்கள் பதில்களை செயற்கை நுண்ணறிவு மூலம் சரிபார்க்கவும் (ஆனால் செயற்கை நுண்ணறிவு சில நேரங்களில் தவறு செய்யக்கூடும் என்பதை நினைவில் வையுங்கள்)."
+  },
+  {
+    "id": 55,
+    "keywords": ["Fitting", "Forming", "workshop"],
+    "question": "Is Fitting & Forming workshop hard? / Fitting & Forming பட்டறை கடினமானதா?",
+    "answer": "🇬🇧 English: No, it is easy, but you must handle tools safely.\n\n🇮🇳 தமிழ்: இல்லை, இதில் தேர்ச்சி பெறுவது எளிது, ஆனால் கருவிகளை எவ்வாறு பாதுகாப்பாகவும் சரியாகவும் கையாள்வது என்பதை நீங்கள் அறிந்திருக்க வேண்டும்."
+  },
+  {
+    "id": 56,
+    "keywords": ["Welding", "workshop", "joints"],
+    "question": "What will I learn in Welding workshop? / Welding பட்டறையில் நான் என்ன கற்றுக்கொள்வேன்?",
+    "answer": "🇬🇧 English: You will learn how to make lap joints and butt joints.\n\n🇮🇳 தமிழ்: நடைமுறை பயிற்சி மூலம் lap joints மற்றும் butt joints எவ்வாறு உருவாக்குவது என்று கற்றுக்கொள்வீர்கள்."
+  },
+  {
+    "id": 57,
+    "keywords": ["EE","contact"],
+    "question": "Who can I contact for E.E. Engineering 2 help? / மின் மற்றும் மின்னணுவியல் பொறியியல் 2 உதவிக்கு நான் யாரைத் தொடர்பு கொள்ளலாம்?",
+    "answer": "🇬🇧 English: You can message Vigna at +601170020198.\n\n🇮🇳 தமிழ்: நீங்கள் விக்னாவை +601170020198 என்ற எண்ணில் தொடர்பு கொள்ளலாம்."
+  },
+  {
+    "id": 58,
+    "keywords": ["EE", "lab report"],
+    "question": "Do E.E. lab reports carry a lot of marks? / மின் மற்றும் மின்னணுவியல் பொறியியல் ஆய்வக அறிக்கைகள் அதிக மதிப்பெண்களைக் கொண்டுள்ளனவா?",
+    "answer": "🇬🇧 English: Yes. Each report contributes 10% of total marks.\n\n🇮🇳 தமிழ்: ஆம். ஒவ்வொரு அறிக்கையும் உங்கள் மொத்த மதிப்பெண்ணில் 10% பங்களிக்கிறது."
+  },
+  {
+    "id": 59,
+    "keywords": ["EE", "final project", "group"],
+    "question": "Is EE final project done alone? / மின் மற்றும் மின்னணுவியல் பொறியியல் இறுதித் திட்டம் தனியாகச் செய்யப்படுகிறதா?",
+    "answer": "🇬🇧 English: No, it is a group project and changes every year.\n\n🇮🇳 தமிழ்: இல்லை, இது ஒரு குழுத் திட்டம். இதன் தலைப்பு அல்லது கருப்பொருள் ஒவ்வொரு ஆண்டும் மாறும்."
+  },
+  {
+    "id": 60,
+    "keywords": ["EE", "practical exam", "semester 2", "sem 2"],
+    "question": "Is there a practical exam in EE Semester 2? / இரண்டாம் பருவத்தில் மின் மற்றும் மின்னணுவியல் பொறியியல் பாடத்திற்கு நடைமுறை ஆய்வகத் தேர்வு உள்ளதா?",
+    "answer": "🇬🇧 English: No practical exams in Semester 2.\n\n🇮🇳 தமிழ்: இல்லை, இரண்டாம் பருவத்தில் நடைமுறைத் தேர்வுகள் எதுவும் இல்லை."
+  },
+  {
+    "id": 61,
+    "keywords": ["EE", "circuits", "electronics"],
+    "question": "What are main topics in EE Engineering 2? / இரண்டாம் பருவத்தில் மின் மற்றும் மின்னணுவியல் பொறியியலின் முக்கிய தலைப்புகள் யாவை?",
+    "answer": "🇬🇧 English: DC circuits, AC circuits, electromagnetism, semiconductor devices, digital electronics.\n\n🇮🇳 தமிழ்: DC circuits, AC circuits, மின்காந்தவியல், குறைக்கடத்தி சாதனங்கள் மற்றும் digital electronics."
+  },
+  {
+    "id": 62,
+    "keywords": ["EE", "YouTube", "Tamil videos"],
+    "question": "What if there are no English EE videos on YouTube? / யூடியூபில் போதுமான மலாய்/ஆங்கில EE காணொளிகள் இல்லை என்றால் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Watch Tamil explanation videos to understand concepts.\n\n🇮🇳 தமிழ்: கருத்துக்களைப் புரிந்து கொள்ள தமிழ் விளக்கக் காணொளிகளைப் பார்க்கலாம்."
+  },
+  {
+    "id": 63,
+    "keywords": ["EE", "lecturers"],
+    "question": "Who are EE Engineering 2 lecturers? / இரண்டாம் பருவத்தில் மின் மற்றும் மின்னணுவியல் பொறியியலின் ஆசிரியர் யார்?",
+    "answer": "🇬🇧 English: Tuan Azrul and Tuan Hazeri.\n\n🇮🇳 தமிழ்: துவான் அஸ்ருல் மற்றும் துவான் ஹசேரி."
+  },
+  {
+    "id": 64,
+    "keywords": ["PB", "marks", "final exam"],
+    "question": "What PB marks should I aim for before final exam? / இறுதித் தேர்வுக்கு முன் நான் எவ்வளவு கல்லூரி மதிப்பெண்களை பெற வேண்டும்?",
+    "answer": "🇬🇧 English: Aim for 59% or higher to stay safe.\n\n🇮🇳 தமிழ்: இறுதித் தேர்வுத் தாள் மிகவும் கடினமாக இருந்தாலும் நீங்கள் பாதுகாப்பாக இருக்க 59% அல்லது அதற்கு மேல் பெற இலக்கு வையுங்கள்."
+  },
+  {
+    "id": 65,
+    "keywords": ["final exam", "EE", "marks", "A grade"],
+    "question": "How many marks needed for A in EE final exam? / A தரம் பெற இறுதி மின் மற்றும் மின்னணுவியல் பொறியியல் தேர்வில் குறைந்தபட்சம் எத்தனை மதிப்பெண்கள்?",
+    "answer": "🇬🇧 English: At least 50 marks in the final exam if PB is strong.\n\n🇮🇳 தமிழ்: உங்கள் கல்லூரி PB மதிப்பெண்கள் ஏற்கனவே மிக அதிகமாக இருந்தால், இறுதித் தேர்வில் குறைந்தது 50 மதிப்பெண்களாவது பெற வேண்டும்."
+  },
+  {
+    "id": 66,
+    "keywords": ["Basic Engineering", "contact"],
+    "question": "Who can I contact for help with Basic Engineering 2? / அடிப்படை பொறியியல் 2 உதவிக்கு நான் யாரைத் தொடர்பு கொள்ளலாம்?",
+    "answer": "🇬🇧 English: You can message Thannes at +601137127453 or +60149125264.\n\n🇮🇳 தமிழ்: நீங்கள் தனேஷை +601137127453 அல்லது +60149125264 என்ற எண்ணில் தொடர்பு கொள்ளலாம்."
+  },
+  {
+    "id": 67,
+    "keywords": ["phone", "Basic Engineering class"],
+    "question": "Can I use my phone during Basic Engineering class? / அடிப்படை பொறியியல் வகுப்பின் போது நான் எனது தொலைபேசியைப் பயன்படுத்தலாமா?",
+    "answer": "🇬🇧 English: No, avoid using your phone because some lecturers really do not like it.\n\n🇮🇳 தமிழ்: இல்லை, வகுப்பின் போது தொலைபேசியைப் பயன்படுத்துவதைத் தவிர்க்கவும், ஏனெனில் சில ஆசிரியர்கள் இதை விரும்புவதில்லை."
+  },
+  {
+    "id": 68,
+    "keywords": ["lecture class", "kuliah"],
+    "question": "What should I do if the big lecture class (kuliah) is too confusing? / பெரிய பாட வகுப்பு மிகவும் குழப்பமாக இருந்தால் நான் என்ன செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Focus more on tutorial classes because lecturers explain topics again there.\n\n🇮🇳 தமிழ்: உங்கள் சிறிய டுடோரியல் வகுப்புகளில் அதிக கவனம் செலுத்துங்கள், ஏனெனில் ஆசிரியர் அங்கே தலைப்புகளை மீண்டும் விளக்குவார்."
+  },
+  {
+    "id": 69,
+    "keywords": ["Basic Engineering 2","Basic Engineering", "practical tests"],
+    "question": "What are the types of practical tests in Basic Engineering 2? / அடிப்படை பொறியியல் 2-இல் உள்ள நடைமுறை சோதனைகளின் வகைகள் யாவை?",
+    "answer": "🇬🇧 English: Electrical, Mechanical, and Civil. Lecturers usually guide you during tests.\n\n🇮🇳 தமிழ்: இதில் 3 பகுதிகள் உள்ளன: மின்பொறியியல், இயந்திரப் பொறியியல், கட்டிட பொறியியல். சோதனையின் போது ஆசிரியர்கள் வழக்கமாக உங்களுக்கு வழிகாட்டுவார்கள்."
+  },
+  {
+    "id": 70,
+    "keywords": ["assignment", "Basic Engineering"],
+    "question": "Can I fix my Basic Engineering assignment if I make a mistake? / நான் தவறு செய்தால் எனது அடிப்படை பொறியியல் பணியை சரிசெய்ய முடியுமா?",
+    "answer": "🇬🇧 English: Yes. Show it to your lecturer and they will let you fix it for full marks.\n\n🇮🇳 தமிழ்: ஆம். அதை முடித்த உடனே உங்கள் ஆசிரியர்களிடம் காட்டுங்கள். நீங்கள் முழு மதிப்பெண்களைப் பெறும் வரை அதைச் சரிசெய்ய அவர்கள் உங்களை அனுமதிப்பார்கள்."
+  },
+  {
+    "id": 71,
+    "keywords": ["Basic Engineering", "final exam", "marks", "A grade"],
+    "question": "How many marks do I need in the final exam to get an A in Basic Engineering? / அடிப்படை பொறியியல் பாடத்தில் A பெற இறுதித் தேர்வில் எனக்கு எத்தனை மதிப்பெண்கள் தேவை?",
+    "answer": "🇬🇧 English: Aim for around 55/100 if your PB marks are strong.\n\n🇮🇳 தமிழ்: உங்கள் கல்லூரி மதிப்பெண்கள் (PB) ஏற்கனவே வலுவாக இருந்தால், இறுதித் தேர்வுத் தாளில் சுமார் 55/100 மதிப்பெண்களைப் பெற இலக்கு வையுங்கள்."
+  },
+  {
+    "id": 72,
+    "keywords": ["Civil Engineering", "Topic 1"],
+    "question": "What is Civil Engineering Topic 1 about? / கட்டிட பொறியியல் தலைப்பு 1 எதைப் பற்றியது?",
+    "answer": "🇬🇧 English: It is mostly theory and requires memorization.\n\n🇮🇳 தமிழ்: இது பெரும்பாலும் கருத்து (Theory) சார்ந்தது மற்றும் நீங்கள் நிறைய தகவல்களை மனப்பாடம் செய்ய வேண்டும்."
+  },
+  {
+    "id": 73,
+    "keywords": ["Permanent Actions", "Variable Actions", "memorize"],
+    "question": "What must I memorize about Permanent & Variable Actions? / Permanent & Variable Actions பற்றி நான் என்ன மனப்பாடம் செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Definitions, types, and examples.\n\n🇮🇳 தமிழ்: அவற்றின் பொருள்களை, வகைகள் மற்றும் எடுத்துக்காட்டுகளை நீங்கள் மனப்பாடம் செய்ய வேண்டும்."
+  },
+  {
+    "id": 74,
+    "keywords": ["Environmental Forces"],
+    "question": "Does Environmental Forces topic come out often in exams? / Environmental Forces தலைப்பு தேர்வுகளில் அடிக்கடி வருகிறதா?",
+    "answer": "🇬🇧 English: No, but you still need to know the concept.\n\n🇮🇳 தமிழ்: இல்லை, இது வழக்கமாக பி.எஸ்.பி.ம் - இல் வருவதில்லை, ஆனால் நீங்கள் அதன் கருத்தை அறிந்திருக்க வேண்டும்."
+  },
+  {
+    "id": 75,
+    "keywords": ["System Response", "Component Response"],
+    "question": "What do I need to know about System and Component Response? / System மற்றும் Component Response பற்றி நான் என்ன தெரிந்து கொள்ள வேண்டும்?",
+    "answer": "🇬🇧 English: Learn definitions, processes, and related diagrams.\n\n🇮🇳 தமிழ்: அவற்றின் பொருள்களை மனப்பாடம் செய்யுங்கள், அவை எவ்வாறு நிகழ்கின்றன என்பதை அறிந்து கொள்ளுங்கள், மேலும் அவற்றை விளக்கும் வரைபடங்களைப் படியுங்கள்."
+  },
+  {
+    "id": 76,
+    "keywords": ["Structural Failure", "materials"],
+    "question": "What material failures must I memorize for Structural Failure? / Structural Failure-க்காக நான் எந்தப் பொருட்களின் தோல்விகளை மனப்பாடம் செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Concrete, steel, masonry, and timber.\n\n🇮🇳 தமிழ்: கான்கிரீட், எஃகு (Steel), மேசன்றி (Masonry) மற்றும் மரம் (Timber)."
+  },
+  {
+    "id": 77,
+    "keywords": ["Slab", "calculation", "load"],
+    "question": "What must I calculate in the Slab subtopic? / Slab துணைத் தலைப்பில் நான் என்ன கணக்கிட வேண்டும்?",
+    "answer": "🇬🇧 English: Self-weight, design load for slabs and beams, and ultimate design load.\n\n🇮🇳 தமிழ்: சுய எடை, ஸ்லாப்கள் மற்றும் பீம்களுக்கான வடிவமைப்பு சுமை மற்றும் இறுதி வடிவமைப்பு சுமை ஆகியவற்றைக் கணக்கிட வேண்டும்."
+  },
+  {
+    "id": 78,
+    "keywords": ["slab types", "one-way", "two-way"],
+    "question": "What are the two types of slabs I must know? / நான் வரையக் கற்றுக் கொள்ள வேண்டிய இரண்டு வகையான slab யாவை?",
+    "answer": "🇬🇧 English: One-way slabs and two-way slabs.\n\n🇮🇳 தமிழ்: ஒன்-வே ஸ்லாப்கள் மற்றும் டூ-வே ஸ்லாப்கள்."
+  },
+  {
+    "id": 79,
+    "keywords": ["dead load", "live load"],
+    "question": "What is the difference between Dead Load and Live Load? / Dead Load மற்றும் Live Load இடையே உள்ள வேறுபாடு என்ன?",
+    "answer": "🇬🇧 English: Dead load is building self-weight; live load is floor finishing.\n\n🇮🇳 தமிழ்: Dead load என்பது கட்டிடத்தின் சுய எடை. Live load என்பது தரை அலங்காரம்."
+  },
+  {
+    "id": 80,
+    "keywords": ["moment diagram", "positive", "negative"],
+    "question": "How do I draw positive and negative in a Moment diagram? / Moment வரைபடத்தில் நேர்மறை மற்றும் எதிர்மறை பக்கங்களை நான் எவ்வாறு வரைய வேண்டும்?",
+    "answer": "🇬🇧 English: Below center line is positive, above is negative.\n\n🇮🇳 தமிழ்: மையக் கோட்டிற்கு கீழே இருப்பது நேர்மறை (+), மற்றும் கோட்டிற்கு மேலே இருப்பது எதிர்மறை (-)."
+  },
+  {
+    "id": 81,
+    "keywords": ["roof truss", "force balance", "tension", "compression"],
+    "question": "What should I check in a Roof Truss question? / Roof Truss கேள்வியில் நான் என்ன சரிபார்க்க வேண்டும்?",
+    "answer": "🇬🇧 English: Check force balance and label tension and compression.\n\n🇮🇳 தமிழ்: விசைகள் சமநிலையில் உள்ளதா என்பதைச் சரிபார்க்கவும் மற்றும் டென்ஷன் மற்றும் கம்ப்ரஷன் என்று பெயரிடவும்."
+  },
+  {
+    "id": 82,
+    "keywords": ["beam", "steel bars", "minimum"],
+    "question": "What is minimum steel bars needed for a Beam? / பீம் வடிவமைக்க தேவையான குறைந்தபட்ச எஃகு கம்பிகள் எத்தனை?",
+    "answer": "🇬🇧 English: Minimum 2 steel bars.\n\n🇮🇳 தமிழ்: குறைந்தபட்ச எண்ணிக்கை 2 எஃகு கம்பிகள் ஆகும்."
+  },
+  {
+    "id": 83,
+    "keywords": ["columns", "types"],
+    "question": "What are the four types of columns? / நான்கு வகையான தூண்கள் யாவை?",
+    "answer": "🇬🇧 English: Short, slender, braced, unbraced columns.\n\n🇮🇳 தமிழ்: Short column, slender column, braced column, மற்றும் unbraced column."
+  },
+  {
+    "id": 84,
+    "keywords": ["column", "link spacing", "calculation"],
+    "question": "How do I choose link spacing for a column? / தூணிற்கு சரியான இணைப்பு இடைவெளியை நான் எவ்வாறு தேர்வு செய்வது?",
+    "answer": "🇬🇧 English: Calculate conditions and use the smallest value.\n\n🇮🇳 தமிழ்: கொடுக்கப்பட்ட மூன்று நிபந்தனைகளைக் கணக்கிட்டு, மிகச்சிறிய மதிப்பைத் பயன்படுத்தவும்."
+  },
+  {
+    "id": 85,
+    "keywords": ["column", "steel bars", "minimum"],
+    "question": "What is minimum steel bars for a Column? / தூணிற்கு தேவையான குறைந்தபட்ச எஃகு கம்பிகள் எத்தனை?",
+    "answer": "🇬🇧 English: Minimum 4 steel bars.\n\n🇮🇳 தமிழ்: குறைந்தபட்ச எண்ணிக்கை 4 எஃகு கம்பிகள் ஆகும்."
+  },
+  {
+    "id": 86,
+    "keywords": ["footing", "drawing", "2D", "3D"],
+    "question": "How should I draw footing structures? / அடிவாரக் கட்டமைப்புகளை நான் எவ்வாறு வரைய வேண்டும்?",
+    "answer": "🇬🇧 English: Learn both 2D and 3D drawings.\n\n🇮🇳 தமிழ்: அவற்றை 2D மற்றும் 3D வடிவங்கள் இரண்டிலும் வரைய நீங்கள் அறிந்திருக்க வேண்டும்."
+  },
+  {
+    "id": 87,
+    "keywords": ["steel", "graph", "stress-strain"],
+    "question": "What graph should I practice for steel? / எஃகுக்காக நான் எந்த வரைபடத்தை பயிற்சி செய்ய வேண்டும்?",
+    "answer": "🇬🇧 English: Stress-strain graph for steel in tension.\n\n🇮🇳 தமிழ்: இழுவிசையில் உள்ள எஃகுக்கான ஸ்ட்ரெஸ்-ஸ்ட்ரெய்ன் வரைபடத்தை வரைய பயிற்சி செய்யுங்கள்."
+  },
+  {
+    "id": 88,
+    "keywords": ["cost estimation", "methods"],
+    "question": "What are the three methods of Cost Estimation? / செலவு மதிப்பீட்டிற்கு பயன்படுத்தப்படும் மூன்று முறைகள் யாவை?",
+    "answer": "🇬🇧 English: Analogous, Parametric, Analytical methods.\n\n🇮🇳 தமிழ்: அனலாக் முறை, பாராமெட்ரிக் முறை மற்றும் பகுப்பாய்வு முறை."
+  },
+  {
+    "id": 89,
+    "keywords": ["taking off", "diagrams", "importance"],
+    "question": "Why check diagrams in Taking Off questions? / Taking Off கேள்விகளில் வரைபடங்களை ஏன் கவனிக்க வேண்டும்?",
+    "answer": "🇬🇧 English: Some important measurements are not written in text.\n\n🇮🇳 தமிழ்: சில முக்கியமான எண்கள் அல்லது அளவீடுகள் உரையில் நேரடியாக எழுதப்பட்டிருக்காது."
+  },
+  {
+    "id": 90,
+    "keywords": ["AOA", "AON", "difference"],
+    "question": "What is the danger with AOA and AON diagrams? / AOA மற்றும் AON வரைபடங்களில் உள்ள ஆபத்து என்ன?",
+    "answer": "🇬🇧 English: They look similar, don’t confuse them.\n\n🇮🇳 தமிழ்: அவை மிகவும் ஒரே மாதிரியாக இருக்கும். அவற்றை ஒன்றோடொன்று குழப்பிக் கொள்ளாமல் கவனமாக இருங்கள்."
+  },
+  {
+    "id": 91,
+    "keywords": ["kN/m", "units", "importance"],
+    "question": "Why are units like kN/m important? / kN/m போன்ற அலகுகள் ஏன் முக்கியம்?",
+    "answer": "🇬🇧 English: Wrong or missing units will lose marks.\n\n🇮🇳 தமிழ்: நீங்கள் அலகுகளை எழுத மறந்துவிட்டால் அல்லது தவறாக மாற்றினால், நீங்கள் மதிப்பெண்களை இழப்பீர்கள்."
+  },
+  {
+    "id": 92,
+    "keywords": ["Co-curricular marks", "10%", "Koku"],
+    "question": "How are the 10% Co-curricular (Koku) marks given? / 10% புறப்பாட நடவடிக்கைகள் மதிப்பெண்கள் எவ்வாறு வழங்கப்படுகின்றன?",
+    "answer": "Attendance gives 30%, Lecturer Assessment gives 20%, and the rest comes from Participation/Achievements."
+  },
+  {
+    "id": 93,
+    "keywords": ["Koku lecturer", "high marks"],
+    "question": "How do I get high marks from my Koku lecturer? / எனது புறப்பாட நடவடிக்கைகள் ஆசிரியரிடமிருந்து அதிக மதிப்பெண்களை நான் எவ்வாறு பெறுவது?",
+    "answer": "Hold a high position in your class activity and ask your lecturer for help on how to write proposals."
+  },
+  {
+    "id": 94,
+    "keywords": ["Participation", "Achievements", "high marks"],
+    "question": "How do I get high marks for Participation/Achievements? / பங்கேற்பு/சாதனைகளுக்கு நான் எவ்வாறு அதிக மதிப்பெண்களைப் பெறுவது?",
+    "answer": "Join at least two innovation competitions, try to win a gold award, or join MASCAR and KAKOM events."
+  },
+  {
+    "id": 95,
+    "keywords": ["project", "innovation competitions"],
+    "question": "Can I use one project for many innovation competitions? / பல கண்டுபிடிப்பு போட்டிகளுக்கு நான் ஒரு திட்டத்தை பயன்படுத்தலாமா?",
+    "answer": "Yes. Create one strong environmental innovation project that fits into multiple competitions."
+  },
+  {
+    "id": 96,
+    "keywords": ["ICS club shirts", "permission", "Tamil words"],
+    "question": "Who must give permission if we want to print Tamil words on our ICS club shirts? / ICS கழக சட்டைகளில் தமிழ் வார்த்தைகளை அச்சிட யார் அனுமதி வழங்க வேண்டும்?",
+    "answer": "You must get permission from Tuan Zam Zam."
+  },
+  {
+    "id": 97,
+    "keywords": ["Pongal", "traditional clothes", "permission"],
+    "question": "Who do we ask if we want to wear traditional Indian clothes for Pongal? / பொங்கலுக்கு பாரம்பரிய இந்திய ஆடைகள் அணிய யாரிடம் கேட்க வேண்டும்?",
+    "answer": "Ask permission from Tuan Suhaimi."
+  },
+  {
+    "id": 98,
+    "keywords": ["JPP election", "slogans"],
+    "question": "What are good slogans to use if I run for the student council (JPP) election? / JPP தேர்தலில் பயன்படுத்த நல்ல முழக்கங்கள் யாவை?",
+    "answer": "Use honest slogans like 'Bukti, bukan janji' or 'Tak main janji manis'."
+  },
+  {
+    "id": 99,
+    "keywords": ["JPP campaign"],
+    "question": "What are popular things to promise students during the JPP campaign? / JPP பிரச்சாரத்தில் மாணவர்களுக்கு வாக்குறுதி அளிக்கக்கூடிய விஷயங்கள் யாவை?",
+    "answer": "Better hostel WiFi, fixing showers, adding hooks, and clotheslines."
+  },
+  {
+    "id": 100,
+    "keywords": ["campaign", "fun activities", "votes"],
+    "question": "What fun activities can I promise to get more votes? / அதிக வாக்குகளைப் பெற நான் என்ன வேடிக்கையான செயல்பாடுகளை வாக்குறுதி அளிக்க முடியும்?",
+    "answer": "Movie nights, gaming tournaments, prom night, and cheap/free drinks."
+  }
+]
